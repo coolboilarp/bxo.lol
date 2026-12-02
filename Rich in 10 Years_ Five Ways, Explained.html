@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rich in 10 Years: Five Ways, Explained</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#fbfdf8;--leaf:#2a9d57;--deep:#0e4a2c;--lime:#b9e27b;--ink:#10261a;--mut:#47624f;--p:0;--s:0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.fig{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;letter-spacing:-.025em;line-height:1.05}
+body::after{content:"";position:fixed;inset:0;z-index:5;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.scene{position:fixed;inset:0;z-index:0;background:linear-gradient(#fff 0%,#f1f9ea 45%,#d9edc2 100%);overflow:hidden}
+.sun{position:absolute;top:8vh;right:12vw;width:34vmin;height:34vmin;border-radius:50%;background:radial-gradient(#fff 0,rgba(255,255,230,.9) 30%,transparent 70%);filter:blur(6px)}
+.hill{position:absolute;left:0;bottom:0;width:100%;transform:translate3d(0,calc(var(--p)*var(--k)*1px),0)}
+.hill path{fill:var(--c)}
+.h1{height:62vh;--k:40;--c:#d3ebba}.h2{height:50vh;--k:80;--c:#a9d98c}.h3{height:38vh;--k:120;--c:#6dbd72}
+#grass{position:absolute;left:0;bottom:-2px;width:100%;height:22vh}
+#grass path{transform-box:fill-box;transform-origin:50% 100%;animation:sway 4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:skewX(-4deg)}to{transform:skewX(5deg)}}
+main{position:relative;z-index:1}
+.nav{position:fixed;z-index:9;top:calc(12px + env(safe-area-inset-top,0px));left:50%;translate:-50% 0;display:flex;gap:6px;align-items:center;padding:6px 8px 6px 18px;border-radius:99px;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(14,74,44,.12);font-weight:600;font-size:15px;white-space:nowrap}
+.nav b{font-family:"Bricolage Grotesque",sans-serif;margin-right:10px;color:var(--deep)}
+.nav a{color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px}
+.nav a:last-child{background:var(--deep);color:#fff}
+.nav a:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.hero{height:260vh}
+.pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;perspective:1500px;padding:80px 4vw 40px}
+.frame{position:relative;width:min(1100px,100%);height:min(640px,74vh);display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:clamp(22px,4vw,56px);background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border:1px solid #fff;border-radius:calc(40px - 22px*var(--p));box-shadow:0 40px 90px rgba(14,74,44,.22),0 0 0 1px rgba(42,157,87,.08);transform:rotateX(calc(18deg*(1 - var(--p)))) scale(calc(.8 + .2*var(--p)));transform-style:preserve-3d;will-change:transform}
+.frame h1{font-size:clamp(40px,7vw,86px);font-weight:800;color:var(--deep)}
+.frame p{margin:18px 0 26px;max-width:46ch;color:var(--mut);font-size:clamp(16px,1.6vw,19px)}
+.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--leaf);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 10px 24px rgba(42,157,87,.35)}
+.chart{position:relative;aspect-ratio:3/2;border-radius:24px;background:linear-gradient(160deg,#f3fbea,#dff1cf);transform:translateZ(60px)}
+.chart svg{width:100%;height:100%}
+.chart .ln{fill:none;stroke:var(--leaf);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p))}
+.chip{position:absolute;left:-8%;bottom:-8%;padding:12px 16px;border-radius:16px;background:#fff;box-shadow:0 18px 40px rgba(14,74,44,.2);font-size:13px;line-height:1.3;color:var(--mut);transform:translate3d(0,calc(var(--p)*-26px),90px)}
+.chip b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--deep)}
+.intro{padding:14vh 6vw 4vh;text-align:center}
+.intro h2{font-size:clamp(34px,5.6vw,68px);color:var(--deep);max-width:16ch;margin:0 auto}
+.intro p{max-width:54ch;margin:18px auto 0;color:var(--mut)}
+.stack{perspective:1600px}
+.way{position:sticky;top:0;min-height:100vh;display:grid;place-items:center;padding:10vh 5vw 6vh}
+.card{width:min(1100px,100%);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,56px);padding:clamp(24px,4vw,52px);border-radius:32px;background:rgba(255,255,255,.8);backdrop-filter:blur(18px) saturate(1.3);border:1px solid #fff;box-shadow:0 30px 80px rgba(14,74,44,.2);transform-origin:50% 0;will-change:transform}
+.card h3{font-size:clamp(30px,4.2vw,52px);font-weight:800;color:var(--deep);margin:8px 0 14px}
+.tag{display:inline-block;padding:5px 12px;border-radius:99px;background:var(--lime);color:var(--deep);font-weight:600;font-size:14px}
+.card p{color:var(--mut)}
+.card ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.card li{padding-left:28px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50% 0 50% 0;background:var(--leaf)}
+.panel{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;min-height:300px;padding:24px;border-radius:24px;background:linear-gradient(165deg,#f3fbea,#cfe9b8)}
+.fig{font-size:clamp(34px,5vw,58px);font-weight:800;color:var(--deep)}
+.panel small{color:var(--mut);line-height:1.4}
+.bars{display:flex;align-items:flex-end;gap:7px;height:130px}
+.bars i{flex:1;border-radius:8px 8px 3px 3px;background:linear-gradient(var(--leaf),#6dbd72);height:calc(var(--h)*var(--in,0)*1%)}
+.calc{position:relative;z-index:1;padding:14vh 5vw}
+.calc div{max-width:720px;margin:0 auto;padding:clamp(24px,4vw,48px);border-radius:32px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(14,74,44,.2)}
+.calc h2{font-size:clamp(30px,4.4vw,52px);color:var(--deep)}
+.calc input{width:100%;margin:24px 0 8px;accent-color:var(--leaf)}
+.calc .fig{font-size:clamp(44px,8vw,88px)}
+.calc p{color:var(--mut);font-size:15px}
+footer{position:relative;z-index:1;padding:0 6vw 26vh;text-align:center;font-size:13px;color:var(--deep);max-width:70ch;margin:0 auto}
+@media(max-width:760px){.frame,.card{grid-template-columns:1fr}.frame{height:auto;min-height:74vh}.chart{display:none}.nav a:nth-child(2){display:none}.panel{min-height:220px}}
+@media(prefers-reduced-motion:reduce){#grass path{animation:none}html{scroll-behavior:auto}}
+.scene{background:linear-gradient(#d6ecf7 0%,#eaf6f3 30%,#fbfdf2 58%,#dcefc6 100%)}
+.sun{top:1vh;right:2vw;width:50vmin;height:50vmin;background:radial-gradient(circle,#fffef2 0,rgba(255,244,190,.9) 20%,rgba(255,236,160,.35) 45%,transparent 70%);filter:blur(3px)}
+.rays{position:absolute;top:-34vmin;right:-24vmin;width:110vmin;height:110vmin;background:repeating-conic-gradient(rgba(255,250,205,.4) 0 5deg,transparent 5deg 17deg);-webkit-mask:radial-gradient(circle,#000 0,transparent 66%);mask:radial-gradient(circle,#000 0,transparent 66%);animation:spin 140s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cloud{position:absolute;width:42vw;height:10vh;border-radius:50%;background:radial-gradient(ellipse,#fff,rgba(255,255,255,0) 70%);filter:blur(10px);opacity:.85;animation:drift 90s linear infinite}
+.c1{top:12vh;left:-45vw}.c2{top:26vh;left:-45vw;animation-duration:130s;animation-delay:-50s;opacity:.6}.c3{top:6vh;left:-45vw;animation-duration:170s;animation-delay:-110s;opacity:.7}
+@keyframes drift{to{transform:translateX(160vw)}}
+.h1 path{fill:url(#g1)}.h2 path{fill:url(#g2)}.h3 path{fill:url(#g3)}.h4 path{fill:url(#g4)}
+.h1{height:64vh;--k:30;filter:blur(1.6px)}.h2{height:54vh;--k:60;filter:blur(.8px)}.h3{height:44vh;--k:95}.h4{height:34vh;--k:140}
+.mist{position:absolute;left:0;right:0;bottom:30vh;height:26vh;background:linear-gradient(transparent,rgba(255,255,255,.6),transparent);filter:blur(12px);animation:mist 14s ease-in-out infinite alternate}
+@keyframes mist{to{transform:translateX(5vw);opacity:.6}}
+.grass{position:absolute;left:0;bottom:-2px;width:100%;height:24vh;filter:drop-shadow(0 -4px 8px rgba(10,60,30,.3))}
+.grass.back{height:30vh;opacity:.75;filter:blur(2px) saturate(.85);transform:translateY(calc(var(--p)*50px))}
+.grass path{transform-box:fill-box;transform-origin:50% 100%;animation:sway 4s ease-in-out infinite alternate}
+.pollen{position:absolute;inset:0}.pollen i{position:absolute;bottom:-10px;border-radius:50%;background:radial-gradient(#fffbd0,rgba(255,240,150,.4) 60%,transparent);animation:rise linear infinite}
+@keyframes rise{0%{opacity:0}10%{opacity:.9}100%{transform:translate3d(40px,-105vh,0);opacity:0}}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(14,74,44,.16))}
+.nav{background:rgba(255,255,255,.7);box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(14,74,44,.08),0 12px 30px rgba(14,74,44,.18)}
+.frame,.card{position:relative}
+.frame,.card,.calc div{box-shadow:0 1px 0 #fff inset,0 -1px 0 rgba(14,74,44,.06) inset,0 2px 4px rgba(14,74,44,.06),0 12px 24px rgba(14,74,44,.1),0 40px 80px rgba(14,74,44,.18),0 80px 140px -30px rgba(14,74,44,.28)}
+.frame::before,.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(520px circle at var(--mx,22%) var(--my,0%),rgba(255,255,255,.55),transparent 45%)}
+.frame{transform:rotateX(calc(18deg*(1 - var(--p)) + var(--tx,0)*1deg)) rotateY(calc(var(--ty,0)*1deg)) scale(calc(.8 + .2*var(--p)))}
+.btn,.nav a:last-child{position:relative;overflow:hidden;color:#fff;font-weight:600;text-shadow:0 1px 1px rgba(0,0,0,.28);transition:transform .15s,box-shadow .15s}
+.btn{margin-bottom:6px;background:linear-gradient(180deg,#4ccb82,#2a9d57 55%,#1f8a49);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 -2px 0 rgba(0,0,0,.12) inset,0 6px 0 #14663a,0 14px 22px rgba(14,74,44,.35),0 26px 40px rgba(42,157,87,.3)}
+.nav a:last-child{background:linear-gradient(180deg,#2c8456,#0e4a2c);box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 3px 0 #052a17,0 8px 14px rgba(14,74,44,.35)}
+.btn::after,.nav a:last-child::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.8s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 1px 0 #14663a,0 4px 8px rgba(14,74,44,.35)}
+.nav a:last-child:active{transform:translateY(2px);box-shadow:0 1px 0 #052a17}
+.tag{background:linear-gradient(180deg,#dcf4ab,#b9e27b);box-shadow:0 1px 0 #fff inset,0 2px 0 #8fbf4f,0 6px 12px rgba(120,170,60,.35)}
+.panel{position:relative;overflow:hidden;box-shadow:inset 0 2px 6px rgba(255,255,255,.9),inset 0 -14px 30px rgba(14,74,44,.1),0 16px 32px rgba(14,74,44,.14)}
+.bars i{background:linear-gradient(90deg,rgba(255,255,255,.4),transparent 45%),linear-gradient(#4cc17f,#1f8a49);box-shadow:0 8px 14px rgba(14,74,44,.28),inset 0 0 0 1px rgba(255,255,255,.3)}
+.chart{box-shadow:inset 0 2px 6px #fff,0 20px 40px rgba(14,74,44,.18)}
+.chart .ln{filter:drop-shadow(0 6px 6px rgba(42,157,87,.5))}
+.chip{box-shadow:0 2px 4px rgba(14,74,44,.08),0 18px 40px rgba(14,74,44,.25),0 1px 0 #fff inset}
+@media(max-width:760px){.chart{display:block;aspect-ratio:5/2}.chip{display:none}}
+@media(prefers-reduced-motion:reduce){.grass path,.cloud,.rays,.mist,.pollen i,.btn::after,.nav a:last-child::after{animation:none}}
+</style></head><body>
+<div class="scene" aria-hidden="true"><div class="sun"></div><div class="rays"></div><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f3ea"/><stop offset="1" stop-color="#c9e4c4"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bde0aa"/><stop offset="1" stop-color="#8fc680"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#80c478"/><stop offset="1" stop-color="#4f9f61"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d9d5b"/><stop offset="1" stop-color="#215f38"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#124a2b"/><stop offset=".55" stop-color="#2f9a56"/><stop offset="1" stop-color="#bdeb80"/></linearGradient></defs></svg>
+<svg class="hill h1" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 190C220 90 380 120 580 180S980 40 1200 110 1360 170 1440 140V400H0Z"/></svg>
+<svg class="hill h2" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 150C180 230 420 60 700 140S1100 220 1440 90V400H0Z"/></svg>
+<div class="mist"></div>
+<svg class="hill h3" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 120C260 40 460 200 760 130S1180 30 1440 150V400H0Z"/></svg>
+<svg class="hill h4" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 170C300 90 520 220 820 150S1200 90 1440 170V400H0Z"/></svg>
+<svg id="grassB" class="grass back" viewBox="0 0 1440 220" preserveAspectRatio="none"></svg>
+<svg id="grass" class="grass" viewBox="0 0 1440 220" preserveAspectRatio="none"></svg>
+<div class="pollen"></div><div class="vig"></div></div>
+<nav class="nav"><b>Evergreen</b><a href="#ways">Five ways</a><a href="#calc">Calculator</a></nav>
+<main>
+<section class="hero"><div class="pin"><div class="frame">
+<div><h1>Get rich in 10 years.</h1><p>Five proven ways to build lasting wealth, explained plainly. Scroll to see how each one compounds.</p><a class="btn" href="#ways">See the five ways</a></div>
+<div class="chart"><svg viewBox="0 0 300 200" aria-hidden="true"><g stroke="#2a9d57" stroke-opacity=".15"><path d="M0 50H300M0 100H300M0 150H300"/></g><path class="ln" pathLength="1" d="M10 182C80 176 130 160 180 120S250 40 290 14"/></svg>
+<div class="chip"><b>≈ $91,000</b>$500 a month at 8% for 10 years</div></div>
+</div></div></section>
+<section class="intro" id="ways"><h2>Wealth is built in five layers.</h2><p>Each layer strengthens the next: earn more, keep more, invest it, own something, then own property. Figures are illustrations, not promises.</p></section>
+<section class="stack">
+<article class="way"><div class="card"><div><span class="tag">Way 1</span><h3>Raise your income</h3><p>Income is the lever you control most in the first three years. Higher pay makes every other step faster.</p><ul><li>Learn one skill employers pay a premium for.</li><li>Negotiate pay at every offer and review.</li><li>Change roles when growth stalls.</li></ul></div><div class="panel"><div class="bars" data-d="30,34,40,46,52,60,66,74,82,92"></div><div class="fig">$60k → $95k</div><small>Example income path with two skill-led raises.</small></div></div></article>
+<article class="way"><div class="card"><div><span class="tag">Way 2</span><h3>Save a big share</h3><p>Your savings rate matters more than any single investment. Aim for 30% or more of take-home pay.</p><ul><li>Pay yourself first with an automatic transfer.</li><li>Cut your three largest costs, not the small ones.</li><li>Keep a six-month cash buffer.</li></ul></div><div class="panel"><div class="bars" data-d="10,20,30,40,50,60,70,80,90,100"></div><div class="fig">$24,000 a year</div><small>Saving $2,000 a month, before any growth.</small></div></div></article>
+<article class="way"><div class="card"><div><span class="tag">Way 3</span><h3>Invest for compounding</h3><p>Low-cost index funds have historically returned about 7–10% a year. Returns vary and are never guaranteed.</p><ul><li>Choose a broad, low-fee index fund.</li><li>Invest the same amount every month.</li><li>Stay invested through downturns.</li></ul></div><div class="panel"><div class="bars" data-d="8,15,23,31,40,50,61,73,86,100"></div><div class="fig">≈ $91,000</div><small>$500 a month at 8% a year for 10 years (an assumption).</small></div></div></article>
+<article class="way"><div class="card"><div><span class="tag">Way 4</span><h3>Build a business</h3><p>A business turns your time into an asset that earns without you. Start small and sell before you build.</p><ul><li>Solve a problem you already understand.</li><li>Find your first ten paying customers.</li><li>Reinvest profit into what works.</li></ul></div><div class="panel"><div class="bars" data-d="4,6,9,14,20,29,42,58,78,100"></div><div class="fig">$5,000 a month</div><small>Example goal: 50 customers paying $100 a month.</small></div></div></article>
+<article class="way"><div class="card"><div><span class="tag">Way 5</span><h3>Own real estate</h3><p>Rental property pays you monthly and builds equity as the mortgage shrinks. Leverage cuts both ways, so buy carefully.</p><ul><li>Buy where rent comfortably exceeds costs.</li><li>Keep reserves for repairs and vacancies.</li><li>Add a second property only after the first earns.</li></ul></div><div class="panel"><div class="bars" data-d="20,24,29,35,42,50,59,69,81,95"></div><div class="fig">$300 a month</div><small>Example cash flow from one rental, plus equity growth.</small></div></div></article>
+</section>
+<section class="calc" id="calc"><div><h2>See your 10 years.</h2><label for="m">Invest each month: <b id="mv">$500</b></label><input id="m" type="range" min="100" max="3000" step="50" value="500"><p>Estimated value after 10 years at 8% a year</p><div class="fig" id="out" style="margin:6px 0 10px;padding:0;box-shadow:none;background:none"></div><p id="sub"></p></div></section>
+</main>
+<footer>This page is educational and not financial advice. Investments can lose value. Speak with a licensed advisor before making decisions.</footer>
+<script>
+const R=document.documentElement,$=s=>[...document.querySelectorAll(s)],cl=v=>Math.max(0,Math.min(1,v));
+function blades(id,n,a,b){let h='';for(let i=0;i<n;i++){const x=Math.random()*1440,t=a+Math.random()*(b-a),l=(Math.random()-.5)*44,w=2.5+Math.random()*5;
+h+=`<path d="M${x} 220Q${x+l*.3} ${220-t*.55} ${x+l} ${220-t}Q${x+l*.4+w} ${220-t*.5} ${x+w} 220Z" fill="url(#gb)" fill-opacity="${(.7+Math.random()*.3).toFixed(2)}" style="animation-delay:${-Math.random()*6}s;animation-duration:${3+Math.random()*3}s"/>`}document.getElementById(id).innerHTML=h}
+blades('grassB',200,50,120);blades('grass',260,70,200);
+const po=document.querySelector('.pollen');for(let i=0;i<26;i++){const s=document.createElement('i');s.style.cssText=`left:${Math.random()*100}%;width:${2+Math.random()*5}px;height:${2+Math.random()*5}px;animation-duration:${10+Math.random()*14}s;animation-delay:${-Math.random()*20}s`;po.appendChild(s)}
+addEventListener('pointermove',e=>{const t=e.target.closest&&e.target.closest('.frame,.card');if(!t)return;const r=t.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;t.style.setProperty('--mx',x+'px');t.style.setProperty('--my',y+'px');if(t.classList.contains('frame')){t.style.setProperty('--ty',((x/r.width-.5)*8).toFixed(2));t.style.setProperty('--tx',(-(y/r.height-.5)*6).toFixed(2))}},{passive:true});
+$('.bars').forEach(b=>b.innerHTML=b.dataset.d.split(',').map(v=>`<i style="--h:${v}"></i>`).join(''));
+const hero=document.querySelector('.hero'),ways=$('.way');let tk=false;
+function up(){tk=false;const y=scrollY,vh=innerHeight;
+R.style.setProperty('--p',cl(y/(hero.offsetHeight-vh)).toFixed(3));
+ways.forEach((w,i)=>{const n=ways[i+1],c=w.firstElementChild;
+if(n){const t=cl((vh-n.getBoundingClientRect().top)/vh);c.style.transform=`scale(${1-.07*t}) rotateX(${6*t}deg) translateZ(${-60*t}px)`;c.style.opacity=1-.4*t}
+w.style.setProperty('--in',cl(1.15-w.getBoundingClientRect().top/vh).toFixed(3))})}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});addEventListener('resize',up);up();
+const m=document.getElementById('m'),f=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+function calc(){const a=+m.value,r=.08/12,v=a*((Math.pow(1+r,120)-1)/r);
+document.getElementById('mv').textContent=f.format(a);document.getElementById('out').textContent=f.format(v);
+document.getElementById('sub').textContent=`You contribute ${f.format(a*120)}. Growth adds about ${f.format(v-a*120)}. An assumption, not a promise.`}
+m.oninput=calc;calc();
+</script></body></html>
