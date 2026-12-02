@@ -1,2 +1,0 @@
-# bxo.lol
-lolololol
